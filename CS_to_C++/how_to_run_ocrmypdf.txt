@@ -1,0 +1,1 @@
+ocrmypdf --redo-ocr -l khm ./PictureTextPDFHere.pdf ./useablePDF.pdf
